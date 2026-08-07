@@ -1,5 +1,9 @@
 # ventura.learn
 
+![MIT](https://img.shields.io/github/license/chamseddinehiddoud/ventura.learn)
+![stars](https://img.shields.io/github/stars/chamseddinehiddoud/ventura.learn)
+![forks](https://img.shields.io/github/forks/chamseddinehiddoud/ventura.learn)
+
 Versão **Ventura** do clássico *freeCodeCamp* — trilha de aprendizado de
 programação gratuita, curada e atualizada, com método para economizar tempo
 (e tokens).
