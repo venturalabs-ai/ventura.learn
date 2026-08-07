@@ -1,5 +1,9 @@
 # Skill: ventura.learn — LOOP Skill Engine / Deterministic Replay
 
+![MIT](https://img.shields.io/github/license/chamseddinehiddoud/ventura.learn)
+![stars](https://img.shields.io/github/stars/chamseddinehiddoud/ventura.learn)
+![forks](https://img.shields.io/github/forks/chamseddinehiddoud/ventura.learn)
+
 Skill de aprendizado de programação com execução **determinística**:
 explore uma vez, compile a receita, replique com ~zero tokens, regenere
 quando o domínio mudar.
