@@ -4,7 +4,7 @@
 ![License](https://img.shields.io/github/license/venturalabs-ai/ventura.learn)
 ![Stars](https://img.shields.io/github/stars/venturalabs-ai/ventura.learn)
 
-**Trilha curada de aprendizado em programação, organizada para progressão prática e replay determinístico.**
+**Trilha curada de aprendizado em programação, organizada para progressão prática e workflow reproduzível.**
 
 ## Classificação
 
@@ -22,9 +22,9 @@ Inspirado por plataformas públicas de ensino como `freeCodeCamp`, usando apenas
 
 ## Método Ventura
 
-`EXPLORE → COMPILE → REPLAY → REGENERATE`
+`EXPLORE → COMPILE → CONSTRAINED REPLAY → REGENERATE`
 
-O plano é definido uma vez, convertido em rotina semanal e revisado somente quando a meta ou o mercado mudarem.
+O plano é definido, convertido em rotina semanal e revisado quando metas, resultados ou mercado mudarem. O método busca consistência operacional, não determinismo de saídas de IA.
 
 ## Critério de progresso
 
